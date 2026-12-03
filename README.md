@@ -1,6 +1,7 @@
 # Sales Dashboard
 
 An interactive Streamlit dashboard for exploring `sales_data.csv`, with KPIs, charts and sidebar filters.
+This dashboard will give you some filters as well.
 
 ## Project structure
 
